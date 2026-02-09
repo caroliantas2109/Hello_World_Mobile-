@@ -1,2 +1,10 @@
-# Hello_World_Mobile-
-Hello World whit Android Studio 
+# Hello World Android 
+
+Simple Android application created with Android Studio.
+
+## Technologies
+- Kotlin
+- Android Studio
+
+## Description
+This project is a basic Hello World app used to practice Android development and GitHub version control.
